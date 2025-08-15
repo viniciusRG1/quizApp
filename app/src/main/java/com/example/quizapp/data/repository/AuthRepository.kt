@@ -7,6 +7,7 @@ import com.google.firebase.auth.auth
 import kotlinx.coroutines.tasks.await
 import com.google.firebase.auth.ktx.*
 import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.FieldValue
 
 class AuthRepository {
     private val auth : FirebaseAuth = Firebase.auth
@@ -30,7 +31,7 @@ class AuthRepository {
         return auth.currentUser?.uid
     }
 
-    suspend fun seveUserData(nickname: String, email: String, userId: String): Result<Unit>{
+    suspend fun saveUserData(nickname: String, email: String, userId: String): Result<Unit>{
         val userProfile = hashMapOf(
             "nickname" to nickname,
             "email" to email,
@@ -56,4 +57,15 @@ class AuthRepository {
     fun logout(){
         auth.signOut()
     }
-}
+
+    suspend fun updateScore(userId: String, score: Long): Result<Unit>{
+        return try {
+            val userDocRef = db.collection("users").document(userId)
+            userDocRef.update("score", FieldValue.increment(score)).await()
+            Result.success(Unit)
+        }catch(e: Exception){
+            Result.failure(e)
+        }
+        }
+    }
+
