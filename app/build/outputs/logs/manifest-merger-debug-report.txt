@@ -1,0 +1,672 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:2:1-27:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\69f826e260126b2db6dfbcc3d4f88b92\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f342271fb81c4aeead7ca0ded0f7af89\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\77f9f6d3b180ff5024f9e2181b26b28a\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\07f37df89c656e3c6df3836aef92a98b\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4172ad97b1c9fb06af31672efe3d2f73\transformed\navigation-compose-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\67231b68ab0de94b4165b5876a40ed44\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6b5a85b3b0694f3489b70ae4f3316000\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\0a9a0864823fdcf62182b5d4ec537afa\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\aec199059d7f42bee4a90549184a6fcc\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3f31b9af77bbfbef6d3b04cb8be6b46a\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7f72cf2340b37180e878626c14a5f1d8\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c4d0bbbe201b140569da74056bad9bb\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\29a92cdbbfede8bb0ef925a51f9fde53\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f529baf064eaa8a5c78cc1bba2316dbc\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\be35cd015f1cbfaabc446c895cf6f5fe\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\526b9fc83db45db2dd6bc965016dac82\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\26120b4ea4161be062d2911df0110533\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\c19d330f0d6a05f6e2be2f75a3af1a86\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\23e628997a63de62010ac125a3777434\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4c2ea6a4e5672fc5fd92580327999ccb\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\485114c5de6b10da35f4360d43946300\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62161ca5a84fb04f35d96d284dcc26f5\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\fbc7c6c6e129eac4936f858ec5d15eb7\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\281a452f9bbb1f4d5b3c633199c7d1c4\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5182c0de099392f6c4f71f2005a81d4\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\037c300e2abbc0505dc5366b4d038e0f\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\93324131c023b7ee208a1fc2ce170d50\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\1f68f6ff54e4d3519a49c4c44f8022b8\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\bb2fe7db80d729d6dca39b54f2c13ba2\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\61a80443164f63eda09639bcb8b1ea71\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dc6501694bdbb05eeeff0e93767e8664\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d3053cfc787393cd5d458a34ccf4ac42\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5162dd798446690527386d51fc8bdbb9\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ed80c3b9048bbf72500b61bdd58a407d\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7789f20732c1c2db1419b44d9d44df61\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d2638a775071276b8740c6b575777752\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\8f409c4479a14b327cd6b025a4c6e0d4\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dcca7efbf13d1ad3855d7e3f2012cdb9\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a6ffbb5b06629e12e8c991e92bb833fe\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\b6366dd7ea272262ad984a0ce0ddcf33\transformed\integrity-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6658a5f5c60ba3b9e6826e63f36e6aa2\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3a0fb9e44b80a398cf94b9b68e27542f\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a95ce684fff67d5ef659eab46d550db6\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cde690f37ca76edb56982b79e971e4c6\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7fc602d9426551f54888afbea5225df1\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3ccaceb67e0711a26405a29a9e717e87\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c9ce22d9cc36c99466aa85fc19c0809\transformed\activity-1.9.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7c7cad1411b6a6fcbd7d695cce52af4a\transformed\activity-ktx-1.9.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cca21ff0cc4f3b75e7981a5164ccc7e2\transformed\activity-compose-1.9.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5e500123c71c4d18e1b1f8eadbf571b\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a0b534f735b53e744b0ce3017f7849a7\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\79681e4a2ac9e11b473dd89081f9b173\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5bdaef364e48c63ae25329cbf5be683a\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a24d8d58af76694217a0c0569cdb57e7\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d781e62eb33a66e9bf23ed78417573\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9759cb6231d6506cbf54437d97d3e385\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\20d86f471a6d8fcdccf04e0ee2325bf6\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d47a4b3103f255f393eb1e06434c98\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\448f95f71580897e0611c08ceb02da67\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\685833332d9423e22bab0dd1c7cdc6b4\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\593d5bea0ec38b47292d12ef6338375e\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\86344abfa09f1e2e116cc65706c49a06\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\043f0b406a4a37f19607d9e647aa6dc7\transformed\firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\690f87494ff09d53ebd54d8a7890569d\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\88b9f623746f2e79b97a418f81a6febd\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\17c85fe506460a7b2faf7defebb85063\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62bbf6439caa2da04d3ea33914f64a9a\transformed\grpc-android-1.57.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\db280439151d329c25ed0cee98d49143\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:5:5-25:19
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:5:5-25:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dcca7efbf13d1ad3855d7e3f2012cdb9\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dcca7efbf13d1ad3855d7e3f2012cdb9\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\b6366dd7ea272262ad984a0ce0ddcf33\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\b6366dd7ea272262ad984a0ce0ddcf33\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6658a5f5c60ba3b9e6826e63f36e6aa2\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6658a5f5c60ba3b9e6826e63f36e6aa2\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a95ce684fff67d5ef659eab46d550db6\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a95ce684fff67d5ef659eab46d550db6\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7fc602d9426551f54888afbea5225df1\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7fc602d9426551f54888afbea5225df1\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\88b9f623746f2e79b97a418f81a6febd\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\88b9f623746f2e79b97a418f81a6febd\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:13:9-45
+	android:dataExtractionRules
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:7:9-65
+activity#com.example.quizapp.MainActivity
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:14:9-24:20
+	android:label
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:17:13-45
+	android:exported
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:16:13-36
+	android:theme
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:18:13-49
+	android:name
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:15:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:19:13-23:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:22:17-77
+	android:name
+		ADDED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml:22:27-74
+uses-sdk
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\69f826e260126b2db6dfbcc3d4f88b92\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\69f826e260126b2db6dfbcc3d4f88b92\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f342271fb81c4aeead7ca0ded0f7af89\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f342271fb81c4aeead7ca0ded0f7af89\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\77f9f6d3b180ff5024f9e2181b26b28a\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\77f9f6d3b180ff5024f9e2181b26b28a\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\07f37df89c656e3c6df3836aef92a98b\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\07f37df89c656e3c6df3836aef92a98b\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4172ad97b1c9fb06af31672efe3d2f73\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4172ad97b1c9fb06af31672efe3d2f73\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\67231b68ab0de94b4165b5876a40ed44\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\67231b68ab0de94b4165b5876a40ed44\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6b5a85b3b0694f3489b70ae4f3316000\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6b5a85b3b0694f3489b70ae4f3316000\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\0a9a0864823fdcf62182b5d4ec537afa\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\0a9a0864823fdcf62182b5d4ec537afa\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\aec199059d7f42bee4a90549184a6fcc\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\aec199059d7f42bee4a90549184a6fcc\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3f31b9af77bbfbef6d3b04cb8be6b46a\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3f31b9af77bbfbef6d3b04cb8be6b46a\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7f72cf2340b37180e878626c14a5f1d8\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7f72cf2340b37180e878626c14a5f1d8\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c4d0bbbe201b140569da74056bad9bb\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c4d0bbbe201b140569da74056bad9bb\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\29a92cdbbfede8bb0ef925a51f9fde53\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\29a92cdbbfede8bb0ef925a51f9fde53\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f529baf064eaa8a5c78cc1bba2316dbc\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f529baf064eaa8a5c78cc1bba2316dbc\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\be35cd015f1cbfaabc446c895cf6f5fe\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\be35cd015f1cbfaabc446c895cf6f5fe\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\526b9fc83db45db2dd6bc965016dac82\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\526b9fc83db45db2dd6bc965016dac82\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\26120b4ea4161be062d2911df0110533\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\26120b4ea4161be062d2911df0110533\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\c19d330f0d6a05f6e2be2f75a3af1a86\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\c19d330f0d6a05f6e2be2f75a3af1a86\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\23e628997a63de62010ac125a3777434\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\23e628997a63de62010ac125a3777434\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4c2ea6a4e5672fc5fd92580327999ccb\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\4c2ea6a4e5672fc5fd92580327999ccb\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\485114c5de6b10da35f4360d43946300\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\485114c5de6b10da35f4360d43946300\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62161ca5a84fb04f35d96d284dcc26f5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62161ca5a84fb04f35d96d284dcc26f5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\fbc7c6c6e129eac4936f858ec5d15eb7\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\fbc7c6c6e129eac4936f858ec5d15eb7\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\281a452f9bbb1f4d5b3c633199c7d1c4\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\281a452f9bbb1f4d5b3c633199c7d1c4\transformed\lifecycle-livedata-core-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5182c0de099392f6c4f71f2005a81d4\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5182c0de099392f6c4f71f2005a81d4\transformed\lifecycle-livedata-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\037c300e2abbc0505dc5366b4d038e0f\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\037c300e2abbc0505dc5366b4d038e0f\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\93324131c023b7ee208a1fc2ce170d50\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\93324131c023b7ee208a1fc2ce170d50\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\1f68f6ff54e4d3519a49c4c44f8022b8\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\1f68f6ff54e4d3519a49c4c44f8022b8\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\bb2fe7db80d729d6dca39b54f2c13ba2\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\bb2fe7db80d729d6dca39b54f2c13ba2\transformed\lifecycle-viewmodel-2.8.3\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\61a80443164f63eda09639bcb8b1ea71\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\61a80443164f63eda09639bcb8b1ea71\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dc6501694bdbb05eeeff0e93767e8664\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dc6501694bdbb05eeeff0e93767e8664\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d3053cfc787393cd5d458a34ccf4ac42\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d3053cfc787393cd5d458a34ccf4ac42\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5162dd798446690527386d51fc8bdbb9\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5162dd798446690527386d51fc8bdbb9\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ed80c3b9048bbf72500b61bdd58a407d\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ed80c3b9048bbf72500b61bdd58a407d\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7789f20732c1c2db1419b44d9d44df61\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7789f20732c1c2db1419b44d9d44df61\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d2638a775071276b8740c6b575777752\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d2638a775071276b8740c6b575777752\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\8f409c4479a14b327cd6b025a4c6e0d4\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\8f409c4479a14b327cd6b025a4c6e0d4\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dcca7efbf13d1ad3855d7e3f2012cdb9\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\dcca7efbf13d1ad3855d7e3f2012cdb9\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a6ffbb5b06629e12e8c991e92bb833fe\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a6ffbb5b06629e12e8c991e92bb833fe\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\b6366dd7ea272262ad984a0ce0ddcf33\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\b6366dd7ea272262ad984a0ce0ddcf33\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6658a5f5c60ba3b9e6826e63f36e6aa2\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\6658a5f5c60ba3b9e6826e63f36e6aa2\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3a0fb9e44b80a398cf94b9b68e27542f\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3a0fb9e44b80a398cf94b9b68e27542f\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a95ce684fff67d5ef659eab46d550db6\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a95ce684fff67d5ef659eab46d550db6\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cde690f37ca76edb56982b79e971e4c6\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cde690f37ca76edb56982b79e971e4c6\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7fc602d9426551f54888afbea5225df1\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7fc602d9426551f54888afbea5225df1\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3ccaceb67e0711a26405a29a9e717e87\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3ccaceb67e0711a26405a29a9e717e87\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c9ce22d9cc36c99466aa85fc19c0809\transformed\activity-1.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5c9ce22d9cc36c99466aa85fc19c0809\transformed\activity-1.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7c7cad1411b6a6fcbd7d695cce52af4a\transformed\activity-ktx-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\7c7cad1411b6a6fcbd7d695cce52af4a\transformed\activity-ktx-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cca21ff0cc4f3b75e7981a5164ccc7e2\transformed\activity-compose-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cca21ff0cc4f3b75e7981a5164ccc7e2\transformed\activity-compose-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5e500123c71c4d18e1b1f8eadbf571b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e5e500123c71c4d18e1b1f8eadbf571b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a0b534f735b53e744b0ce3017f7849a7\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a0b534f735b53e744b0ce3017f7849a7\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\79681e4a2ac9e11b473dd89081f9b173\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\79681e4a2ac9e11b473dd89081f9b173\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5bdaef364e48c63ae25329cbf5be683a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5bdaef364e48c63ae25329cbf5be683a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a24d8d58af76694217a0c0569cdb57e7\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a24d8d58af76694217a0c0569cdb57e7\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d781e62eb33a66e9bf23ed78417573\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d781e62eb33a66e9bf23ed78417573\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9759cb6231d6506cbf54437d97d3e385\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9759cb6231d6506cbf54437d97d3e385\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\20d86f471a6d8fcdccf04e0ee2325bf6\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\20d86f471a6d8fcdccf04e0ee2325bf6\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d47a4b3103f255f393eb1e06434c98\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\e1d47a4b3103f255f393eb1e06434c98\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\448f95f71580897e0611c08ceb02da67\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\448f95f71580897e0611c08ceb02da67\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\685833332d9423e22bab0dd1c7cdc6b4\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\685833332d9423e22bab0dd1c7cdc6b4\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\593d5bea0ec38b47292d12ef6338375e\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\593d5bea0ec38b47292d12ef6338375e\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\86344abfa09f1e2e116cc65706c49a06\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\86344abfa09f1e2e116cc65706c49a06\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\043f0b406a4a37f19607d9e647aa6dc7\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\043f0b406a4a37f19607d9e647aa6dc7\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\690f87494ff09d53ebd54d8a7890569d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\690f87494ff09d53ebd54d8a7890569d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\88b9f623746f2e79b97a418f81a6febd\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\88b9f623746f2e79b97a418f81a6febd\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\17c85fe506460a7b2faf7defebb85063\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\17c85fe506460a7b2faf7defebb85063\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62bbf6439caa2da04d3ea33914f64a9a\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62bbf6439caa2da04d3ea33914f64a9a\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\db280439151d329c25ed0cee98d49143\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\db280439151d329c25ed0cee98d49143\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62bbf6439caa2da04d3ea33914f64a9a\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\62bbf6439caa2da04d3ea33914f64a9a\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\da8b841afdeb4a3d7cf6c918af4935f6\transformed\firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\5694f20ce3fe4c0d1da526ef3512d214\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:21:17-111
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\83f3a493753cc4c119eb837a0e4ef840\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\154b44fa073f7dda486e3b5b7a07e199\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\605b0e52fabfbf51ca184c4730e4fc73\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\ba29993a95fe7a0e1f5b0c088e37cdd8\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a72058cac0cdf3d337346f3b24c2441e\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\92e1c983ed2adee1d83f9418d6a0a5f0\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\060f78dece6b4173c349508f5f1a413a\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\9d90e596ee3c2c6a9127afd33e7669d1\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\cc2b4a8f56997fd3d2f03ab0321dbbed\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\3d648c51c7a4a17a2247f0433eea6f4f\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\d8e2a100c7f1ac3441af091e0e4da5ad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f0d74ac8eef22c370c34f5dc0bd1bf6e\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.quizapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.quizapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\63417f47d8f5dc1c061bea441f6272f7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\a4ae12b1b53392f9d7b23e60041d92df\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
