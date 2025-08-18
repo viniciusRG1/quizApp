@@ -27,5 +27,10 @@ fun HomeScreen(navController: NavController) {
         Button(onClick = { navController.navigate("ranking") }) {
             Text("Ranking Geral")
         }
+        Spacer(modifier = Modifier.height(32.dp))
+
+        Button(onClick = { navController.navigate("add_question") }) {
+            Text("Adicionar Pergunta")
+        }
     }
 }

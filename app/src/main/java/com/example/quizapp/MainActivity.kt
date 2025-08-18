@@ -4,7 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
-import androidx.compose.runtime.LaunchedEffect // <-- Import que faltava
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -17,12 +17,7 @@ import com.example.quizapp.ui.auth.AuthViewModel
 import com.example.quizapp.ui.auth.AuthViewModelFactory
 import com.example.quizapp.ui.quiz.QuizViewModel
 import com.example.quizapp.ui.quiz.QuizViewModelFactory
-import com.example.quizapp.ui.screens.HistoryScreen
-import com.example.quizapp.ui.screens.HomeScreen
-import com.example.quizapp.ui.screens.LoginScreen
-import com.example.quizapp.ui.screens.QuizScreen
-import com.example.quizapp.ui.screens.RankingScreen
-import com.example.quizapp.ui.screens.RegisterScreen
+import com.example.quizapp.ui.screens.*
 import com.example.quizapp.ui.theme.QuizAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -60,6 +55,9 @@ class MainActivity : ComponentActivity() {
                     }
                     composable("ranking") {
                         RankingScreen(quizRepository = QuizRepository(application))
+                    }
+                    composable("add_question") {
+                        AddQuestionScreen(navController, quizRepository = QuizRepository(application))
                     }
                 }
 

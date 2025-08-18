@@ -7,6 +7,7 @@ import androidx.room.CoroutinesRoom;
 import androidx.room.EntityInsertionAdapter;
 import androidx.room.RoomDatabase;
 import androidx.room.RoomSQLiteQuery;
+import androidx.room.SharedSQLiteStatement;
 import androidx.room.util.CursorUtil;
 import androidx.room.util.DBUtil;
 import androidx.sqlite.db.SupportSQLiteStatement;
@@ -37,6 +38,8 @@ public final class QuizDao_Impl implements QuizDao {
   private final Converters __converters = new Converters();
 
   private final EntityInsertionAdapter<UserScore> __insertionAdapterOfUserScore;
+
+  private final SharedSQLiteStatement __preparedStmtOfClearQuestions;
 
   public QuizDao_Impl(@NonNull final RoomDatabase __db) {
     this.__db = __db;
@@ -78,6 +81,14 @@ public final class QuizDao_Impl implements QuizDao {
         }
       }
     };
+    this.__preparedStmtOfClearQuestions = new SharedSQLiteStatement(__db) {
+      @Override
+      @NonNull
+      public String createQuery() {
+        final String _query = "DELETE FROM questions";
+        return _query;
+      }
+    };
   }
 
   @Override
@@ -112,6 +123,29 @@ public final class QuizDao_Impl implements QuizDao {
           return Unit.INSTANCE;
         } finally {
           __db.endTransaction();
+        }
+      }
+    }, $completion);
+  }
+
+  @Override
+  public Object clearQuestions(final Continuation<? super Unit> $completion) {
+    return CoroutinesRoom.execute(__db, true, new Callable<Unit>() {
+      @Override
+      @NonNull
+      public Unit call() throws Exception {
+        final SupportSQLiteStatement _stmt = __preparedStmtOfClearQuestions.acquire();
+        try {
+          __db.beginTransaction();
+          try {
+            _stmt.executeUpdateDelete();
+            __db.setTransactionSuccessful();
+            return Unit.INSTANCE;
+          } finally {
+            __db.endTransaction();
+          }
+        } finally {
+          __preparedStmtOfClearQuestions.release(_stmt);
         }
       }
     }, $completion);

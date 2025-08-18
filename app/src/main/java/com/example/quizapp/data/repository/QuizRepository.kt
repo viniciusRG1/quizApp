@@ -40,12 +40,23 @@ class QuizRepository(context: Context) {
         }
     }
 
+    suspend fun addQuestion(pergunta: Perguntas): Result<Unit> {
+        return try {
+            quizCollection.add(pergunta).await()
+            Log.d("QuizRepository", "Nova pergunta adicionada ao Firebase.")
+            quizDao.clearQuestions()
+            Log.d("QuizRepository", "Cache local de perguntas limpo.")
+            Result.success(Unit)
+        } catch (e: Exception) {
+            Log.e("QuizRepository", "Erro ao adicionar nova pergunta.", e)
+            Result.failure(e)
+        }
+    }
+
     suspend fun saveUserScore(userScore: UserScore) {
         try {
-            // Salva na nuvem
             scoreCollection.add(userScore).await()
             Log.d("QuizRepository", "Pontuação salva no Firebase.")
-            // Salva localmente
             quizDao.insertScore(userScore)
             Log.d("QuizRepository", "Pontuação salva no banco de dados local.")
         } catch (e: Exception) {

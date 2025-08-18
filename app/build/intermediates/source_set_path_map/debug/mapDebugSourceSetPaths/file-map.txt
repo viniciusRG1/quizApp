@@ -57,10 +57,10 @@ com.example.quizapp-play-services-base-18.0.1-55 C:\Users\Servidor Xeon\.gradle\
 com.example.quizapp-navigation-runtime-2.7.7-56 C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f342271fb81c4aeead7ca0ded0f7af89\transformed\navigation-runtime-2.7.7\res
 com.example.quizapp-play-services-basement-18.3.0-57 C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f4491475cac09ad51f86cf577c544766\transformed\play-services-basement-18.3.0\res
 com.example.quizapp-ui-tooling-data-release-58 C:\Users\Servidor Xeon\.gradle\caches\8.13\transforms\f529baf064eaa8a5c78cc1bba2316dbc\transformed\ui-tooling-data-release\res
-com.example.quizapp-res-59 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\build\generated\res\processDebugGoogleServices
-com.example.quizapp-resValues-60 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\build\generated\res\resValues\debug
-com.example.quizapp-packageDebugResources-61 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.quizapp-packageDebugResources-62 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.quizapp-debug-63 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.quizapp-debug-64 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\debug\res
-com.example.quizapp-main-65 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp-dados-locais-sincronizacao\app\src\main\res
+com.example.quizapp-res-59 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\build\generated\res\processDebugGoogleServices
+com.example.quizapp-resValues-60 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\build\generated\res\resValues\debug
+com.example.quizapp-packageDebugResources-61 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.quizapp-packageDebugResources-62 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.quizapp-debug-63 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.quizapp-debug-64 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\src\debug\res
+com.example.quizapp-main-65 C:\Users\Servidor Xeon\Desktop\quizApp-dados-locais-sincronizacao\quizApp\app\src\main\res

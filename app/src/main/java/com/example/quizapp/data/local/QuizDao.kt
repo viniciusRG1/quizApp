@@ -17,6 +17,8 @@ interface QuizDao {
     @Query("SELECT * FROM questions")
     suspend fun getAllQuestions(): List<Perguntas>
 
+    @Query("DELETE FROM questions")
+    suspend fun clearQuestions()
 
     @Insert
     suspend fun insertScore(score: UserScore)
