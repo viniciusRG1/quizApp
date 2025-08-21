@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">44319299037</string>
+    <string name="google_api_key" translatable="false">AIzaSyD_I8BjfpZp55EgMEH6FfowEYoxrtXkveo</string>
+    <string name="google_app_id" translatable="false">1:44319299037:android:c42438e793b5c8543f1234</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD_I8BjfpZp55EgMEH6FfowEYoxrtXkveo</string>
+    <string name="google_storage_bucket" translatable="false">appquiz-14c74.firebasestorage.app</string>
+    <string name="project_id" translatable="false">appquiz-14c74</string>
+</resources>
